@@ -1,0 +1,17 @@
+{
+  "name": "claude-agent-skills-library",
+  "version": "0.1.0",
+  "description": "Reusable agent instructions, safeguards and checks for building dependable AI workflows.",
+  "license": "MIT",
+  "skills": [
+    {"name": "verification-checklist", "category": "Quality and safety", "path": "skills/verification-checklist/SKILL.md", "eval": "evals/verification-checklist.md"},
+    {"name": "claims-and-sources-check", "category": "Quality and safety", "path": "skills/claims-and-sources-check/SKILL.md", "eval": "evals/claims-and-sources-check.md"},
+    {"name": "risk-review", "category": "Planning and risk", "path": "skills/risk-review/SKILL.md", "eval": "evals/risk-review.md"},
+    {"name": "decision-record-writer", "category": "Planning and risk", "path": "skills/decision-record-writer/SKILL.md", "eval": "evals/decision-record-writer.md"},
+    {"name": "status-update-writer", "category": "Communication", "path": "skills/status-update-writer/SKILL.md", "eval": "evals/status-update-writer.md"},
+    {"name": "plain-english-rewrite", "category": "Communication", "path": "skills/plain-english-rewrite/SKILL.md", "eval": "evals/plain-english-rewrite.md"},
+    {"name": "handoff-note", "category": "Handoff and follow-up", "path": "skills/handoff-note/SKILL.md", "eval": "evals/handoff-note.md"},
+    {"name": "meeting-actions-extractor", "category": "Handoff and follow-up", "path": "skills/meeting-actions-extractor/SKILL.md", "eval": "evals/meeting-actions-extractor.md"}
+  ],
+  "guardrails": "guardrails/guardrail-patterns.md"
+}
