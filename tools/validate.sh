@@ -2,7 +2,6 @@
 # Checks that every skill has a SKILL.md with a matching name and a description, a manifest entry,
 # and an eval file with at least two cases. Also checks the manifest does not point at missing files.
 # Exit 0 = all pass, 1 = a check failed, 2 = could not run.
-export PATH=/opt/homebrew/bin:/usr/local/bin:$PATH
 ROOT="${1:-$(cd "$(dirname "$0")/.." && pwd)}"
 command -v python3 >/dev/null || { echo "COULD NOT RUN: python3 missing"; exit 2; }
 [ -f "$ROOT/manifest.json" ] || { echo "COULD NOT RUN: manifest.json missing"; exit 2; }

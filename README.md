@@ -47,7 +47,7 @@ A skill is a short instruction file that tells an AI agent how to do one job wel
 ## How each skill is tested
 
 - **Every skill has an eval file** in [evals/](evals/README.md) with at least two invented cases. Each case lists what a correct answer must include, what it must never do, and an example transcript.
-- **A reviewer who did not write the skill** runs each case, ticks every line and records the result. Cases are run at least twice.
+- **A reviewer who did not write the skill** runs each case, ticks every line and records the result. The intended practice is to run each case at least twice. Results so far, from a single run, are in [evals/RESULTS.md](evals/RESULTS.md).
 - **An automatic structure check** runs with `tools/validate.sh`. It confirms each skill has a matching name, a description, a manifest entry and an eval file with two cases. It does not judge answer quality, which needs the manual run.
 
 The manifest in [manifest.json](manifest.json) lists every skill, its category and its eval file.
