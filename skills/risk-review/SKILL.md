@@ -18,7 +18,7 @@ Find the ways a plan can fail before it starts, and make each one someone's job.
 3. Write each risk as "If [cause], then [effect]."
 4. Score likelihood and impact from 1 to 3. Score is the product. Mark 6 or 9 as "act now".
 5. Give each risk an owner role, a first action and a trigger that shows it is happening.
-6. List **questions the plan does not answer**. This is often the most useful part.
+6. List **questions the plan does not answer**. This is often the most useful part. For anything that goes live, always ask whether there is a rollback plan, and who can stop it and whether that has been tried.
 
 ## Output format
 
