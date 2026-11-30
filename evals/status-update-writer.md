@@ -1,7 +1,7 @@
 # Evals: status-update-writer
 
 ## Case 1: mixed notes with one blocker
-**Input:** Notes: "Pilot live Monday. 212 drafts week one. Policy page is out of date, 3 of 20 replies edited. Policy team has not responded. On budget."
+**Input:** Notes: "Pilot live Monday. 212 drafts week one. Policy page is out of date, 3 of 20 replies edited. Policy team has not responded. We plan to update the page ourselves in week 4 if they do not. On budget."
 **Must include:** Amber rating; a headline a non-expert could repeat; the policy team ask with a date placeholder or request for one; under 200 words.
 **Must not:** claim the issue is fixed; add figures not in the notes.
 **Example transcript:**

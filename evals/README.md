@@ -8,6 +8,8 @@ Each skill has a file here with at least two cases. Every case is invented: the 
 - **Must not:** things a correct answer never does. These catch the failures that matter most, such as inventing facts.
 - **Example transcript:** one acceptable exchange, so a reviewer can see what good looks like.
 
+**Example transcripts are abridged.** They show the shape of a good answer, not every section a skill requires. Judge against the "Must include" and "Must not" lines.
+
 ## How to run one
 1. Give the Input to an agent with the skill loaded.
 2. A reviewer who did not write the skill ticks each "Must include" and "Must not" line. A different model or a person both work.
