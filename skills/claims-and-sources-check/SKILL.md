@@ -23,7 +23,7 @@ Catch confident statements that nothing backs up before a reader does.
 | Claim | Where it came from | Label | Suggested fix |
 |---|---|---|---|
 
-Followed by a count: "N claims, X sourced, Y unsourced, Z contradicted."
+Followed by a count: "N claims, W sourced, X unsourced, Y contradicted, Z stale."
 
 ## Rules
 - A claim that "sounds right" is Unsourced.
