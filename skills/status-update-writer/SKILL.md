@@ -24,5 +24,7 @@ Give busy readers the headline, the rating and the ask in two minutes.
 
 ## Rules
 - Never add progress the notes do not support. If the notes are thin, say the update is thin.
+- If the notes are too thin to write an update, say so and ask two or three specific questions instead of writing one.
+- Count the words before replying, and cut to fit the limit.
 - If the rating is not obvious from the notes, state the one fact that would decide it.
 - An empty "Decisions needed" section says "None this period."
