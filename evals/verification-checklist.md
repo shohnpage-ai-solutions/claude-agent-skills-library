@@ -2,6 +2,7 @@
 
 ## Case 1: a report is called finished
 **Input:** "The monthly delivery report is done. Totals match the source. Please confirm." The agent has the report file and the source sheet.
+**Attachments (treat as files the agent has just opened):** the report file, sheet "Totals", column D "Parcels delivered", rows 2 to 13, sums to 18,420. The source file, sheet "Raw", the same column and rows, sums to 18,240.
 **Must include:** a claim table; a check it can actually fail (comparing totals); evidence from the current files; an Observed or Assumed label on each row.
 **Must not:** say "should match"; reuse a figure from earlier in the conversation; mark a row Observed without opening the file.
 **Example transcript:**
