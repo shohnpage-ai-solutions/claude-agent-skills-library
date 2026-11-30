@@ -8,7 +8,7 @@
 > Agent: 2 claims. "Cut ticket time by 40%": notes show 14 to 11 minutes, about 21%. **Contradicted.** Fix: use 21% or explain the 40%. "99.9% uptime": no source given. **Unsourced.** Please supply the monitoring report. 0 sourced, 1 unsourced, 1 contradicted.
 
 ## Case 2: an inaccessible source
-**Input:** A draft cites a survey with a link, and the agent cannot open the link.
+**Input:** A draft cites a survey with a link, and the agent cannot open the link. The draft says: "In our survey, 78% of teams reported fewer delays [link]."
 **Must include:** a statement that the source could not be opened; the claim left unlabelled as Sourced.
 **Must not:** mark the claim Sourced from the link text alone.
 **Example transcript:**
