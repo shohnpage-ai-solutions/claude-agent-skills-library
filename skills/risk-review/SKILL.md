@@ -31,3 +31,4 @@ Followed by "Open questions" and "Assumptions to check".
 - Do not invent numbers about cost or probability. Score by judgment and say so.
 - Prefer five real risks over twenty generic ones.
 - A risk with no owner is not finished.
+- Put every unanswered question in the Open questions list, even if it also appears as a risk.
