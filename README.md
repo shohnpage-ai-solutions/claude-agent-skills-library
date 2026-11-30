@@ -20,7 +20,7 @@ A skill is a short instruction file that tells an AI agent how to do one job wel
 | Skill | What it does |
 |---|---|
 | [verification-checklist](skills/verification-checklist/SKILL.md) | Checks each claim of "done" against evidence, and separates observed from assumed |
-| [claims-and-sources-check](skills/claims-and-sources-check/SKILL.md) | Lists the factual claims in a draft and labels each sourced, unsourced or contradicted |
+| [claims-and-sources-check](skills/claims-and-sources-check/SKILL.md) | Lists the factual claims in a draft and labels each sourced, unsourced, contradicted or stale |
 
 ### Planning and risk
 | Skill | What it does |
